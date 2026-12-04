@@ -1,0 +1,1 @@
+Coloca tu foto como mi-foto.jpg en esta carpeta. Para usar portadas reales, reemplaza los bloques .cover por etiquetas img o agrega background-image en style.css.
